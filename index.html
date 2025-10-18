@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liberdade Financeira Hoje — Dicas Rápidas para Sair do Vermelho</title>
+  <meta name="description" content="Como sair das dívidas, economizar e criar renda extra — passos práticos que qualquer pessoa pode aplicar hoje. Artigos semanais, guias e ferramentas.">
+  <meta property="og:title" content="Liberdade Financeira Hoje" />
+  <meta property="og:description" content="Como sair das dívidas, economizar e criar renda extra — passos práticos que qualquer pessoa pode aplicar hoje." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.png" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+
+  <!-- Tailwind CDN (rápido para protótipo) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Pequenas customizações */
+    .gradient-hero { background: linear-gradient(90deg,#0f172a 0%, #0ea5a4 100%); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">$</div>
+        <div>
+          <h1 class="text-lg font-extrabold">Liberdade Financeira Hoje</h1>
+          <p class="text-xs text-gray-500">Dicas rápidas. Resultados reais.</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center">
+        <a href="#artigos" class="hover:underline">Artigos</a>
+        <a href="#cursos" class="hover:underline">Cursos & Ferramentas</a>
+        <a href="#sobre" class="hover:underline">Sobre</a>
+        <button id="open-subscribe" class="px-4 py-2 bg-green-600 text-white rounded">Quero Sair do Vermelho</button>
+      </nav>
+      <button id="mobile-menu-btn" class="md:hidden">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden bg-white border-b md:hidden">
+    <div class="px-6 py-4 flex flex-col gap-3">
+      <a href="#artigos">Artigos</a>
+      <a href="#cursos">Cursos & Ferramentas</a>
+      <a href="#sobre">Sobre</a>
+      <button id="open-subscribe-2" class="px-4 py-2 bg-green-600 text-white rounded">Quero Sair do Vermelho</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="gradient-hero text-white py-16">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">Como sair das dívidas e começar a ganhar dinheiro ainda este mês</h2>
+        <p class="mt-4 text-green-100">Métodos práticos, passo a passo — sem promessas vazias. Baixe o mini-guia grátis e receba nossa sequência de e-mails com ações que realmente funcionam.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#newsletter" id="cta-hero" class="inline-block bg-white text-gray-900 px-5 py-3 rounded font-semibold">Baixar Mini-Guia GRÁTIS</a>
+          <a href="#artigos" class="inline-block border border-white px-5 py-3 rounded text-white">Ler artigos</a>
+        </div>
+
+        <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-green-100">
+          <li>✔️ Técnicas para reduzir despesas hoje</li>
+          <li>✔️ Ideias de renda extra que exigem pouco investimento</li>
+          <li>✔️ Como usar afiliados para ganhar comissões</li>
+          <li>✔️ Checklist para negociar dívidas</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow text-gray-900">
+        <h3 class="font-bold text-xl">Inscreva-se e receba:</h3>
+        <p class="text-sm text-gray-600 mt-2">Mini-guia gratuito + sequência de 5 e-mails com ações diárias.</p>
+        <form id="subscribe-form-hero" class="mt-4 grid gap-3">
+          <input required name="email" type="email" placeholder="Seu melhor e-mail" class="w-full px-4 py-3 border rounded" />
+          <button type="submit" class="w-full bg-green-600 text-white px-4 py-3 rounded font-semibold">Enviar e receber guia</button>
+          <p class="text-xs text-gray-500">Sem spam. Você pode cancelar a qualquer momento.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="container mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <!-- Conteúdo principal -->
+    <section class="lg:col-span-2">
+      <div class="flex items-center justify-between">
+        <h2 id="artigos" class="text-2xl font-bold">Artigos em destaque</h2>
+        <a href="#" class="text-sm text-green-600">Ver todos</a>
+      </div>
+
+      <!-- Lista de artigos (cards) -->
+      <div class="mt-6 grid gap-6">
+        <!-- Artigo 1 -->
+        <article class="bg-white rounded-lg p-6 shadow">
+          <h3 class="text-xl font-bold">3 Passos Imediatos para Cortar R$ 500 das Suas Despesas</h3>
+          <p class="mt-2 text-sm text-gray-600">Estratégias práticas para identificar gastos desnecessários e negociar faturas ainda este mês.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-gray-500">Leitura: 4 min</div>
+            <a href="#" class="text-green-600 font-semibold">Ler agora →</a>
+          </div>
+        </article>
+
+        <!-- Artigo 2 -->
+        <article class="bg-white rounded-lg p-6 shadow">
+          <h3 class="text-xl font-bold">Como Transformar R$200 em Renda Extra Recorrente (Sem Vender Produtos)</h3>
+          <p class="mt-2 text-sm text-gray-600">Modelos simples de microinvestimento e criação de ativos digitais que geram retorno.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-gray-500">Leitura: 6 min</div>
+            <a href="#" class="text-green-600 font-semibold">Ler agora →</a>
+          </div>
+        </article>
+
+        <!-- Artigo 3 -->
+        <article class="bg-white rounded-lg p-6 shadow">
+          <h3 class="text-xl font-bold">Checklist: Negociando Dívidas com Bancos e Cartões</h3>
+          <p class="mt-2 text-sm text-gray-600">Roteiro de fala, documentos necessários e táticas para reduzir juros e parcelas.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-gray-500">Leitura: 5 min</div>
+            <a href="#" class="text-green-600 font-semibold">Ler agora →</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Seção de post em destaque com texto apelativo -->
+      <div class="mt-10 bg-gradient-to-r from-yellow-50 to-white p-6 rounded-lg border-l-4 border-yellow-400">
+        <h3 class="text-lg font-extrabold">Título provocador: O erro financeiro que 9 em cada 10 pessoas cometem</h3>
+        <p class="mt-3 text-sm text-gray-700">Você pode estar sabotando seu orçamento sem perceber. Neste artigo explicamos o erro e damos um plano de 7 dias para corrigir.</p>
+        <div class="mt-4">
+          <a href="#" class="font-bold text-yellow-600">Quero o plano de 7 dias →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <h4 class="font-bold">Ferramenta rápida</h4>
+        <p class="text-xs text-gray-500 mt-2">Calculadora: quanto você precisa economizar por mês para quitar sua dívida em 12 meses.</p>
+        <form id="calc-form" class="mt-3 grid gap-2">
+          <input id="total-debt" type="number" placeholder="Total da dívida (R$)" class="px-3 py-2 border rounded" />
+          <input id="months" type="number" placeholder="Meses (ex: 12)" class="px-3 py-2 border rounded" />
+          <button type="button" id="calc-btn" class="w-full bg-green-600 text-white px-3 py-2 rounded">Calcular</button>
+        </form>
+        <div id="calc-result" class="mt-3 text-sm text-gray-700"></div>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg shadow">
+        <h4 class="font-bold">Cursos & Ferramentas (Afiliados)</h4>
+        <p class="text-xs text-gray-500 mt-2">Ganhe mais rápido com indicações: cursos selecionados que funcionam para iniciantes.</p>
+        <ul class="mt-3 space-y-2">
+          <li class="flex items-center justify-between">
+            <div>
+              <div class="font-semibold">Curso Renda Extra 30</div>
+              <div class="text-xs text-gray-500">Aprenda a criar microprodutos digitais</div>
+            </div>
+            <a class="ml-4 inline-block px-3 py-1 bg-yellow-400 rounded text-xs font-bold" href="#" target="_blank" rel="noopener">Acessar</a>
+          </li>
+
+          <li class="flex items-center justify-between">
+            <div>
+              <div class="font-semibold">Ferramenta de Orçamento</div>
+              <div class="text-xs text-gray-500">Planilhas e automações prontas</div>
+            </div>
+            <a class="ml-4 inline-block px-3 py-1 bg-yellow-400 rounded text-xs font-bold" href="#" target="_blank" rel="noopener">Ver</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg shadow text-center">
+        <h4 class="font-bold">Populares</h4>
+        <ol class="mt-3 text-sm text-gray-600 list-decimal list-inside">
+          <li><a href="#">Como economizar R$200 no supermercado</a></li>
+          <li><a href="#">5 ideias de renda extra para finais de semana</a></li>
+          <li><a href="#">Como renegociar seu cartão com 3 frases</a></li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Cursos e Ferramentas (seção longa para afiliados) -->
+  <section id="cursos" class="container mx-auto px-6 py-12">
+    <div class="bg-white rounded-lg shadow p-6">
+      <h2 class="text-2xl font-bold">Cursos e Ferramentas Recomendadas</h2>
+      <p class="text-sm text-gray-600 mt-2">Parcerias e materiais testados por nossa equipe. Use seus links de afiliado aqui para ganhar comissões.</p>
+
+      <div class="mt-6 grid md:grid-cols-3 gap-4">
+        <div class="p-4 border rounded">
+          <h3 class="font-bold">Treinamento: Geração de Renda Digital</h3>
+          <p class="text-xs text-gray-500">Ideal para quem quer criar o primeiro produto digital.</p>
+          <a href="#" class="inline-block mt-3 px-4 py-2 bg-green-600 text-white rounded">Ver oferta</a>
+        </div>
+
+        <div class="p-4 border rounded">
+          <h3 class="font-bold">Planilha Orçamentária Profissional</h3>
+          <p class="text-xs text-gray-500">Automatize seu controle financeiro.</p>
+          <a href="#" class="inline-block mt-3 px-4 py-2 bg-green-600 text-white rounded">Ver oferta</a>
+        </div>
+
+        <div class="p-4 border rounded">
+          <h3 class="font-bold">Ferramenta: Vendas por Afiliado</h3>
+          <p class="text-xs text-gray-500">Como estruturar funis simples que convertem.</p>
+          <a href="#" class="inline-block mt-3 px-4 py-2 bg-green-600 text-white rounded">Ver oferta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="container mx-auto px-6 py-12">
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h2 class="text-2xl font-bold">Sobre o projeto</h2>
+      <p class="mt-3 text-gray-700">Somos um time que acredita que educação financeira prática salva vidas. Nosso foco é entregar ações rápidas, testadas e fáceis de aplicar.</p>
+      <p class="mt-3 text-sm text-gray-500">Quer monetizar com o site? Use: anúncios, posts patrocinados, cursos próprios e links de afiliado. Se quiser, eu te ajudo a criar as páginas de venda e a sequência de e-mails.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-12">
+    <div class="container mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between">
+      <div class="text-sm text-gray-600">© 2025 Liberdade Financeira Hoje — Todos os direitos reservados</div>
+      <div class="flex gap-4 mt-3 md:mt-0">
+        <a href="#" class="text-sm text-gray-600">Política de Privacidade</a>
+        <a href="#" class="text-sm text-gray-600">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Newsletter modal (simples) -->
+  <div id="subscribe-modal" class="fixed inset-0 hidden items-center justify-center bg-black/40 z-50">
+    <div class="bg-white rounded-lg p-6 w-full max-w-md">
+      <h3 class="text-xl font-bold">Receba o mini-guia grátis</h3>
+      <p class="text-sm text-gray-600 mt-2">Dicas diárias por e-mail para sair das dívidas e começar a ganhar.</p>
+      <form id="subscribe-form-modal" class="mt-4 grid gap-3">
+        <input required name="email" type="email" placeholder="Seu melhor e-mail" class="w-full px-4 py-3 border rounded" />
+        <div class="flex gap-2">
+          <button type="submit" class="flex-1 bg-green-600 text-white px-4 py-3 rounded">Quero o guia</button>
+          <button type="button" id="close-subscribe" class="flex-1 border px-4 py-3 rounded">Fechar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile menu
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Subscribe modal controls
+    const subscribeModal = document.getElementById('subscribe-modal');
+    const openBtns = [document.getElementById('open-subscribe'), document.getElementById('open-subscribe-2')];
+    openBtns.forEach(b => { if(b) b.addEventListener('click', () => subscribeModal.classList.remove('hidden')) });
+    document.getElementById('close-subscribe').addEventListener('click', () => subscribeModal.classList.add('hidden'));
+
+    // Simple subscribe handlers (local prototype) - replace with Mailchimp/ConvertKit webhook in produção
+    function handleSubscribe(form, modalClose=true) {
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        const f = e.target;
+        const email = f.email.value.trim();
+        if(!email) return alert('Coloque um e-mail válido');
+        // armazenar localmente — trocar por integração real
+        const subs = JSON.parse(localStorage.getItem('subs') || '[]');
+        subs.push({email, date: new Date().toISOString()});
+        localStorage.setItem('subs', JSON.stringify(subs));
+        alert('Obrigado! O mini-guia será enviado para ' + email + ' (simulado).');
+        f.reset();
+        if(modalClose) subscribeModal.classList.add('hidden');
+      });
+    }
+    handleSubscribe(document.getElementById('subscribe-form-hero'), false);
+    handleSubscribe(document.getElementById('subscribe-form-modal'));
+
+    // Calculadora simples
+    document.getElementById('calc-btn').addEventListener('click', () => {
+      const total = parseFloat(document.getElementById('total-debt').value || 0);
+      const months = parseInt(document.getElementById('months').value || 1);
+      if(total <= 0 || months <= 0) { document.getElementById('calc-result').innerText = 'Insira valores válidos.'; return }
+      const perMonth = (total / months).toFixed(2);
+      document.getElementById('calc-result').innerText = `Você precisa pagar R$ ${perMonth} por mês para quitar em ${months} meses.`;
+    });
+
+    // CTA no hero
+    document.getElementById('cta-hero').addEventListener('click', (e) => { e.preventDefault(); subscribeModal.classList.remove('hidden'); });
+
+    // Pequena proteção: transformar todos os links de afiliado ("Ver oferta") para abrir em nova aba com tracking (ex: adicionar ?aff=SEU_ID)
+    document.querySelectorAll('a').forEach(a => {
+      if(a.href === '#' ) return;
+      // placeholder — quando tiver links reais, considere adicionar parâmetros de afiliado aqui
+    });
+  </script>
+</body>
+</html>
